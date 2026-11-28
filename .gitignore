@@ -1,0 +1,25 @@
+# Build output and logs
+target/
+*.log
+
+# Archives, release packages, database backups and dumps
+*.tar.gz
+*.tgz
+*.dtcpkg
+*.backup
+*.dump
+
+# Keys: only the public release key may be uploaded
+*.pem
+!src/main/resources/release-public.pem
+
+# Secrets
+.env
+
+# Real supplier data and full data copies
+audit/
+tools/claude-harness/
+
+# Stray file and private backup folder
+/Install
+Backup_2026-11-10/
